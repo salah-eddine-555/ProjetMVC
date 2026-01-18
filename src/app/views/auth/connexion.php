@@ -1,3 +1,4 @@
+<?php include '../nav.php'; ?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -10,7 +11,7 @@
             font-family: Arial, Helvetica, sans-serif;
             background-color: #f4f6f8;
             height: 100vh;
-            display: flex;
+            
             align-items: center;
             justify-content: center;
         }
@@ -20,6 +21,8 @@
             width: 100%;
             max-width: 400px;
             padding: 30px;
+            margin-top: 10%;
+            justify-self: center;
             border-radius: 8px;
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
         }
@@ -91,6 +94,12 @@
 
     <div class="login-container">
         <h2>Connexion</h2>
+        
+        <?php if(!empty($erreur)): ?>
+            <div style="color: red; margin-bottom: 10px;">
+                <?= htmlspecialchars($erreur) ?>
+            </div>
+        <?php endif; ?>
 
         <form action='../../../../../Auth/login'  method="POST">
 

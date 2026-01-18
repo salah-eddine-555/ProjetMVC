@@ -1,3 +1,4 @@
+<?php include '../nav.php'; ?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -42,6 +43,7 @@
                 <label for="role">Rôle</label>
                 <select id="role" name="role">
                      <option value="user" selected>Utilisateur</option>
+                    
                 </select>
             </div>
 

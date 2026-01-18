@@ -13,11 +13,13 @@ class Router {
     }
 
     public function resolveURI($uri){
-        $arrayuri = explode('/', $uri);
+         $arrayuri = explode('/', $uri);
         $controller = $arrayuri[1];
-        $method = $arrayuri[2];
+        $method = $arrayuri[2] ?? 'index';
 
         $controller = ucfirst($controller) . 'Controller';
+        // var_dump($controller);
+        // var_dump($method);
 
         return [
             'controller' => $controller,
